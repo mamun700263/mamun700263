@@ -37,7 +37,7 @@ Role-based school management platform built with Django, Django REST Framework, 
 
 - Implemented scoped JWT access control for platform users.
 - Built an examination and ranking engine that aggregates multi-class subject results, performs automatic calculations, and generates PDF result certificates.
-- Lead a five-person development team for the platform’s second iteration through task allocation, code reviews, mentoring, and technical delivery.
+- Led a five-person development team for the platform’s second iteration through task allocation, code reviews, mentoring, and technical delivery.
 - Improved high-traffic endpoints with Redis caching and query optimization.
 - Added automated tests, custom automation scripts, and Swagger/OpenAPI documentation.
 
