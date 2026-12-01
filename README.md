@@ -6,8 +6,7 @@ Computer Science undergraduate at [Wrexham University](https://www.wrexham.ac.uk
 
 Currently seeking a **Summer 2027 Software Engineering Internship**.
 
-[Portfolio](https://www.allmamun.com/) · [LinkedIn](https://www.linkedin.com/in/md-abdullah-all-mamun) · [GitHub](https://github.com/mamun700263) · [Email](mailto:mamun700263@gmail.com)
-
+[Portfolio](https://www.allmamun.com/) · [LinkedIn](https://www.linkedin.com/in/md-abdullah-all-mamun) · [GitHub](https://github.com/mamun700263) · [Email](mailto:mamun700263@gmail.com) . [Resume](https://drive.google.com/file/d/1teJKTMAYk6XBb6g3WXf_5_6_euU5Q9Y2/view?usp=drive_link)
 ## Technical Skills
 
 | Area | Technologies |
