@@ -21,7 +21,7 @@ Currently seeking a **Summer 2027 Software Engineering Internship**.
 
 ## Selected Projects
 
-### TavDev Monitor — Uptime Monitoring Platform
+### TavDev Monitor — Uptime Monitoring Platform [Live site](https://monitor.tavdev.com/) | [Client](https://github.com/mamun700263/Tavdev_tools) | [Server](https://api.tavdev.com/)
 
 Full-stack uptime monitoring platform built with FastAPI, PostgreSQL, Redis, Celery, and Next.js.
 
@@ -31,7 +31,7 @@ Full-stack uptime monitoring platform built with FastAPI, PostgreSQL, Redis, Cel
 - Designed normalized PostgreSQL schemas with Alembic migrations and added Redis caching for fast live-status reads.
 - Containerized the application with Docker Compose.
 
-### NarayanPur High School — Student Management Platform
+### NarayanPur High School — Student Management Platform [Live site](https://www.narayanpurhighschool.edu.bd/) | [Client](https://github.com/mamun700263/Narayanpur_high_school_backend) | [Server](https://narayanpur-high-school.onrender.com/)
 
 Role-based school management platform built with Django, Django REST Framework, PostgreSQL, and Redis, serving **500+ active users**.
 
